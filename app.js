@@ -1,28 +1,33 @@
-let numeroSecreto = gerarNumeroAleatorio();
-
-function exibirTextoNaTela(tag, texto) {
-    let campo = document.querySelector(tag);
-    campo.innerHTML = texto;
+function Ola(){
+    alert( 'Olá mundo')
 }
-
-exibirTextoNaTela('h1', 'Jogo do número secreto');
-exibirTextoNaTela('p', 'Escolha um número entre 1 e 10');
-
-function verificarChute() {
-    let chute = document.querySelector('input').value;
-    console.log(chute == numeroSecreto);
+Ola();
+function OlaNome(nome) {
+    alert(`Olá, ${nome}`)   
 }
+OlaNome('wesley');
 
-function gerarNumeroAleatorio() {
-    return parseInt(Math.random() * 10 + 1);
+function Dobrar(numero){
+    numero=dobrar*2;
 }
+alert(Dobrar(10));
 
+let media=calcMedia(4,7,8);
+function media (a,b,c){
+    media=(a,b,c)/3;
+}
+console.log(media)
+let numeroMaior=valorMaior(6,87)
+function valorMaior(a,b){
+    return a>b ? a :b;
+}
+console.log(numeroMaior);
 
-
-
-
-
-
+let numeroDobro= numeroFinal(68);
+function numeroFinal(numero){
+    return numero*numero;
+}
+console.log(numeroDobro);
 
 
 
